@@ -1,44 +1,59 @@
 <div align="center">
 
-# YAPTAPE
+# YapTape
 
-**Every group chat has a story.**
+**Your group chat, wrapped.**
 
-A playable recap for the people who said “one last thing” at 2:47 AM.
-
-**8 story tracks**　✳　**32 award categories**　✳　**0 accounts required**
+Turn a WhatsApp, Instagram or Telegram chat into a recap you can play with friends.
 
 </div>
 
+## Who said it?
+
+> **Maya**　Hot take, we should get a group divorce before the road trip
+>
+> **???**　And who gets custody of the aux?
+
+Was it **Leo**, **Zoya** or **Dev**?
+
+<details>
+<summary><strong>Reveal the answer</strong></summary>
+
+**Zoya.** She also used 794 emoji and won *Emoji Royalty*. Somehow the aux is still up for grabs.
+
+</details>
+
+Those lines come from **The Side Quest**, our fictional demo chat. Tap **Try demo** in YapTape to meet all six friends and see what happens over 5,421 messages.
+
+## What’s on your tape?
+
+Rip open the pack and flip through **eight illustrated slides**. See when your chat gets loud, which phrases keep coming back and who always breaks the silence.
+
+Then guess who won each award before you reveal the results. Here’s how three of the 32 awards played out in the demo.
+
+| Award | Winner | What earned it |
+| --- | --- | --- |
+| 🌙 Night Owl | Leo | Sent 501 messages between midnight and 5 am |
+| 📣 Full Volume | Maya | Wrote 67 messages in ALL CAPS |
+| ⚡ Chat Reviver | Maya | Got the group talking again 31 times after at least six hours of silence |
+
+Every friend gets a **collectible card**. Win Night Owl and your mascot gets sleepy eyes and an iced coffee. Win Full Volume and it gets a megaphone.
+
+## Pick a way to play
+
+- **Want the full recap?** Open a WhatsApp chat export, an Instagram message archive or a Telegram JSON file on your phone or computer.
+- **Only have screenshots?** Choose **Mini-Lore**, check the text YapTape reads from your screenshots, and make a mini receipt.
+- **Together in person?** Open **Party Mode**, add nicknames and write your own questions. Pass the phone, vote and reveal the winners. You can play without a chat.
+- **Already chatting in desktop Chrome?** The optional **Web Sync** extension can scroll back through an open conversation. It may miss older messages, so use an export for a more complete recap.
+
+## What stays private?
+
+YapTape reads your chat on your device. You don’t need an account. Only use a conversation you have permission to analyze.
+
+In **After Hours**, the host approves each quote before anyone gets to guess who wrote it. Share cards start with names hidden. Check the preview before sending one back to the group.
+
 ---
 
-## Side A　/　Play the chat back
+Made by [Pranav Adusumilli](https://github.com/Pranav-Adusumilli) · [Get help](mailto:pranavadi30@gmail.com)
 
-Who brought the chat back from the dead? Who sent a whole essay in one message? Who was still typing at sunrise?
-
-YapTape turns a conversation into an illustrated story deck, a roomful of inside jokes and a set of collectible player cards. Rip open the foil pack, put your guesses in and see who takes home the awards.
-
-| Track | What happens |
-| :--- | :--- |
-| **01　Wrapped** | Flip through eight illustrated slides covering the people, peak hours and habits behind the chat. |
-| **02　The Vault** | Explore awards like Night Owl, Full Volume and Chat Reviver. Each one comes from something the chat actually did. |
-| **03　After Hours** | The host privately picks which quotes make it into a round of “Who said it?” |
-| **04　Recap Studio** | Make a receipt, a story or a player card. Preview it with names hidden before you share. |
-
-## Side B　/　No export handy?
-
-- **Mini-Lore** reads screenshots on your device. Check the transcript before making a mini recap.
-- **Party Mode** lets everyone write questions, pass the phone and reveal the votes together.
-- **Web Sync** is a companion extension for desktop Chrome. It can load older messages in an open WhatsApp Web, Telegram Web or Instagram Direct conversation. Scans can be incomplete.
-
-For the full timeline, use a WhatsApp export, Telegram JSON or Instagram message archive. The sample tape uses fictional messages.
-
-## The house rules
-
-Use conversations you have permission to analyze. Chat analysis runs in your browser. You decide what to save, what to share and which lines are okay to read out loud.
-
----
-
-Created by [Pranav Adusumilli](https://github.com/Pranav-Adusumilli)　·　[Support and privacy](mailto:pranavadi30@gmail.com)
-
-This repository is the public product showcase. The source code is private.
+This is YapTape’s public showcase. The source code is private.
