@@ -1,10 +1,14 @@
 <div align="center">
 
+<img src="https://yaptape.pages.dev/icon192.png" width="72" alt="">
+
 # YapTape
 
 **Your group chat, wrapped.**
 
 Turn a WhatsApp, Instagram or Telegram chat into a recap you can play with friends.
+
+**[Open YapTape →](https://yaptape.pages.dev/)**　·　[Play Party Mode](https://yaptape.pages.dev/party)　·　[Privacy policy](https://yaptape.pages.dev/privacy)
 
 </div>
 
@@ -23,7 +27,7 @@ Was it **Leo**, **Zoya** or **Dev**?
 
 </details>
 
-Those lines come from **The Side Quest**, our fictional demo chat. Tap **Try demo** in YapTape to meet all six friends and see what happens over 5,421 messages.
+Those lines come from **The Side Quest**, our fictional demo chat. [Open YapTape](https://yaptape.pages.dev/) and tap **Try demo** to meet all six friends and see what happens over 5,421 messages.
 
 ## What’s on your tape?
 
@@ -44,7 +48,7 @@ Every friend gets a **collectible card**. Win Night Owl and your mascot gets sle
 - **Want the full recap?** Open a WhatsApp chat export, an Instagram message archive or a Telegram JSON file on your phone or computer.
 - **Only have screenshots?** Choose **Mini-Lore**, check the text YapTape reads from your screenshots, and make a mini receipt.
 - **Together in person?** Open **Party Mode**, add nicknames and write your own questions. Pass the phone, vote and reveal the winners. You can play without a chat.
-- **Already chatting in desktop Chrome?** The optional **Web Sync** extension can scroll back through an open conversation. It may miss older messages, so use an export for a more complete recap.
+- **Already chatting in desktop Chrome?** The optional **Web Sync** extension can scroll back through an open conversation. Choose **1-Click Web Sync** on the homepage for manual installation instructions. It may miss older messages, so use an export for a more complete recap.
 
 ## What stays private?
 
